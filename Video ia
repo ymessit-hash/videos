@@ -1,0 +1,12 @@
+curl --request POST \
+  --url https://api.minimax.io/v1/video_generation \
+  --header 'Authorization: Bearer <token>' \
+  --header 'Content-Type: application/json' \
+  --data '
+{
+  "model": "MiniMax-Hailuo-2.3",
+  "prompt": "A man picks up a book [Pedestal up], then reads [Static shot].",
+  "duration": 6,
+  "resolution": "1080P"
+}
+'
